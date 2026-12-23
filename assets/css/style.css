@@ -273,5 +273,8 @@ hr {
   vertical-align: middle;
 }
 
-
-
+.loop-video {
+  display: block;
+  height: auto;
+  transition: .5s ease;
+}
